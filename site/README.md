@@ -21,8 +21,7 @@ build, commit the generated files together with the source.
 order). Then add a `dict(key=..., badge=..., img=..., img2=..., links=[...])` to `PUBS`
 in `content.py` with the same key. Use two different figure files for `img`/`img2`
 to get the hover swap; set `featured=True` (and a one-line `blurb`) to show it before
-"Show all" in the Selected publications view. If the real author order differs from the CV's (the CV lists
-S. Gairola first for equal-contribution papers), give the true order in `authors`.
+"Show all" in the Selected publications view. If the real author order differs from the bib's, give the true order in `authors` (normally not needed; the bib carries the real order).
 The build writes a clean `assets/bib/<key>.bib` for every paper and embeds the same
 text in the page's copy/download panel.
 
